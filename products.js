@@ -13,7 +13,7 @@ const products = [
     condition: "Vintage condition; please see photographs.",
     dimensions: "Add ring size / measurements",
     description: "Add a short description of this piece, its details and character.",
-    images: ["assets/products/photo-placeholder.svg", "assets/products/photo-placeholder.svg"]
+    images: ["assets/products/Earrings1.jpg"]
   },
   {
     id: "example-necklace",
