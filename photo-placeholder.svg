@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#e9e4d9"/>
+<circle cx="400" cy="430" r="150" fill="none" stroke="#aaa294" stroke-width="12"/>
+<text x="400" y="690" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#777166">ADD PRODUCT PHOTO</text>
+<text x="400" y="740" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="5" fill="#777166">AG VINTAGE SILVER</text>
+</svg>
