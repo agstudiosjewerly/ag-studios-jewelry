@@ -36,5 +36,17 @@ const products = [
     dimensions: "Add measurements",
     description: "Add a short description of this piece, its details and character.",
     images: ["assets/products/photo-placeholder.svg", "assets/products/photo-placeholder.svg"]
+  },
+
+    {
+    id: "example-bracelet",
+    name: "Vintage earrings",
+    category: "Earrings",
+    price: "Price on request",
+    material: "Sterling silver",
+    condition: "Vintage condition; please see photographs.",
+    dimensions: "Add measurements",
+    description: "Add a short description of this piece, its details and character.",
+    images: ["assets/products/photo-placeholder.svg", "assets/products/photo-placeholder.svg"]
   }
 ];
