@@ -40,7 +40,7 @@ const products = [
   },
   {
     id: "example-earrings",
-    name: "Three Looped Earrings",
+    name: "Three Looped Earrings - SOLD",
     category: "Earrings",
     price: "Price on request",
     material: "Sterling silver",
@@ -48,5 +48,16 @@ const products = [
     dimensions: "Add measurements",
     description: "Add a short description of this piece, its details and character.",
     images: ["assets/products/Earrings1.JPG"]
+  },
+    {
+    id: "ring1",
+    name: "Onyx Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    condition: "Vintage condition; please see photographs.",
+    dimensions: "Size 7.5",
+    description: "Vintage onyx diamond silver ring",
+    images: ["assets/products/Ring1.JPG"]
   }
 ];
