@@ -14,7 +14,13 @@ html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 14px; }
 a { color: inherit; text-decoration: none; }
 .site-header { height: 92px; padding: 16px 6vw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
-.brand img { display: block; width: 62px; height: 62px; object-fit: contain; mix-blend-mode: multiply; }
+.brand img {
+  display: block;
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
 .main-nav { display: flex; gap: clamp(18px, 4vw, 52px); text-transform: uppercase; letter-spacing: .13em; font-size: 10px; }
 .main-nav a, .text-link, .back-link { transition: opacity .2s ease; }
 .main-nav a:hover, .text-link:hover, .back-link:hover { opacity: .55; }
@@ -78,7 +84,10 @@ h1, h2, h3, p { margin-top: 0; }
 .compact-footer { display: flex; justify-content: space-between; align-items: center; }
 .compact-footer .copyright { margin: 0; }
 @media (max-width: 760px) {
-  .site-header { height: 78px; padding: 12px 5vw; }
+.site-header {
+  height: 120px;
+  padding: 15px 6vw;
+}
   .brand img { width: 52px; height: 52px; }
   .main-nav { gap: 14px; font-size: 8px; }
   .intro { min-height: 430px; padding: 85px 20px; }
