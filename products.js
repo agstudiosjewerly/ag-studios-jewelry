@@ -6,37 +6,36 @@
 */
 const products = [
   {
-    id: "example-ring",
-    name: "Vintage silver ring",
-    category: "Rings",
+    id: "loopsearrings",
+    name: "Loop Earrings",
+    category: "Earrings",
     price: "Price on request",
     material: "Sterling silver",
     condition: "Vintage condition; please see photographs.",
-    dimensions: "Add ring size / measurements",
-    description: "Add a short description of this piece, its details and character.",
-    images: ["assets/products/photo-placeholder.svg"]
+    dimensions: "3cm long",
+    description: "Sterling Silver Loop Earrings",
+    images: ["assets/products/LoopsEarrings.JPG"]
   },
   {
-    id: "example-necklace",
-    name: "Vintage silver necklace",
+    id: "purplependant",
+    name: "Amethyst Pendant",
     category: "Necklaces",
     price: "Price on request",
     material: "Sterling silver",
     condition: "Vintage condition; please see photographs.",
     dimensions: "Add chain length / measurements",
-    description: "Add a short description of this piece, its details and character.",
-    images: ["assets/products/photo-placeholder.svg"]
+    description: "Amethyst Teardrop Pendant",
+    images: ["assets/products/PurplePendant.JPG"]
   },
   {
-    id: "example-bracelet",
-    name: "Vintage silver bracelet",
-    category: "Bracelets",
+    id: "HeartLocket",
+    name: "Vintage Heart Locket",
+    category: "Necklaces",
     price: "Price on request",
     material: "Sterling silver",
     condition: "Vintage condition; please see photographs.",
-    dimensions: "Add measurements",
-    description: "Add a short description of this piece, its details and character.",
-    images: ["assets/products/photo-placeholder.svg"]
+    description: "Vintage Heart Locket",
+    images: ["assets/products/HeartLocket.JPG"]
   },
   {
     id: "example-earrings",
