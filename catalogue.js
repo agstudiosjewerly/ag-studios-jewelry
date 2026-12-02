@@ -44,9 +44,9 @@ function renderCategories() {
 const categoryImages = {
   "All": "assets/products/all.jpg",
   "Earrings": "assets/products/earrings.JPG",
-  "Rings": "assets/products/rings.JPG",
-  "Bracelets": "assets/products/bracelets.JPG",
-  "Necklaces": "assets/products/necklaces.JPG",
+  "Rings": "assets/products/rings.jpg",
+  "Bracelets": "assets/products/bracelets.jpg",
+  "Necklaces": "assets/products/necklaces.jpg",
   "Pendants": "assets/products/pendants.JPG"
 };
   
