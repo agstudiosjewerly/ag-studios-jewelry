@@ -38,15 +38,27 @@ function showCategory(category) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+
 function renderCategories() {
+  const categoryImages = {
+    "All": "assets/products/all.jpg",
+    "Earrings": "assets/products/earrings.jpg",
+    "Rings": "assets/products/rings.jpg",
+    "Bracelets": "assets/products/bracelets.jpg",
+    "Necklaces": "assets/products/necklaces.jpg",
+    "Pendants": "assets/products/pendants.jpg"
+  };
+
   categoryGrid.innerHTML = categories.map(category => `
     <button class="category-card"
-      data-category="${category}">
+      data-category="${category}"
+      style="background-image: url('${categoryImages[category]}')">
       <span>${category}</span>
       <span class="category-arrow">↗</span>
     </button>
   `).join("");
 }
+
 
 function renderStatusFilters() {
   const statuses = ["All", "Available", "Sold"];
