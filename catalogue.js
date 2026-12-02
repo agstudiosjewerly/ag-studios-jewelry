@@ -49,7 +49,7 @@ const categoryImages = {
   "Necklaces": "assets/products/necklaces.JPG",
   "Pendants": "assets/products/pendants.JPG"
 };
-  };
+  
 
   categoryGrid.innerHTML = categories.map(category => `
     <button class="category-card"
