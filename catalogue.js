@@ -42,7 +42,7 @@ function showCategory(category) {
 function renderCategories() {
 
 const categoryImages = {
-  "All": "assets/products/all.JPG",
+  "All": "assets/products/all.jpg",
   "Earrings": "assets/products/earrings.JPG",
   "Rings": "assets/products/rings.JPG",
   "Bracelets": "assets/products/bracelets.JPG",
