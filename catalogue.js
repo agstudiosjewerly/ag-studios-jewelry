@@ -56,7 +56,6 @@ const categoryImages = {
       data-category="${category}"
       style="background-image: url('${categoryImages[category]}')">
       <span>${category}</span>
-      <span class="category-arrow">↗</span>
     </button>
   `).join("");
 }
