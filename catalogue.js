@@ -41,12 +41,12 @@ function showCategory(category) {
 
 function renderCategories() {
   const categoryImages = {
-    "All": "assets/products/all.jpg",
-    "Earrings": "assets/products/earrings.jpg",
-    "Rings": "assets/products/rings.jpg",
-    "Bracelets": "assets/products/bracelets.jpg",
-    "Necklaces": "assets/products/necklaces.jpg",
-    "Pendants": "assets/products/pendants.jpg"
+    "All": "assets/products/all.JPG",
+    "Earrings": "assets/products/earrings.JPG",
+    "Rings": "assets/products/rings.JPG",
+    "Bracelets": "assets/products/bracelets.JPG",
+    "Necklaces": "assets/products/necklaces.JPG",
+    "Pendants": "assets/products/pendants.JPG"
   };
 
   categoryGrid.innerHTML = categories.map(category => `
