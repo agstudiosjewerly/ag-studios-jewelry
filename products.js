@@ -272,6 +272,94 @@ const products = [
     description: "Ring featuring a sculpted rose with darkened detailing.",
     images: ["assets/products/IMG_3969.jpg"]
   },
+  {
+    id: "FivePetalFlowerRing",
+    name: "Five-Petal Flower Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Ring with a sculpted five-petal flower and darkened detailing.",
+    images: ["assets/products/IMG_3972.JPG"]
+  },
+  {
+    id: "CoilCharmRing",
+    name: "Coil Ring with Bead Charms",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Wide coiled band with small dangling bead charms.",
+    images: ["assets/products/IMG_3973.JPG"]
+  },
+  {
+    id: "RidgedSquareRing",
+    name: "Ridged Square Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Bold, wide square-shaped band with three raised ridges.",
+    images: ["assets/products/IMG_3974.JPG"]
+  },
+  {
+    id: "LayeredCrossoverRing",
+    name: "Layered Crossover Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Domed band of overlapping, crisscrossing strands.",
+    images: ["assets/products/IMG_3975.JPG"]
+  },
+  {
+    id: "SculptedStarRing",
+    name: "Sculpted Star Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Statement ring with a dimensional, pointed star.",
+    images: ["assets/products/IMG_3976.JPG"]
+  },
+  {
+    id: "PaleRoundStatementRing",
+    name: "Pale Round Statement Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Large round pale cream-pink centre with a soft lustre in a smooth bezel setting.",
+    images: ["assets/products/IMG_3977.JPG"]
+  },
+  {
+    id: "BlueStoneRing",
+    name: "Blue Stone Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Faceted blue oval stone with slotted detailing on the shoulders.",
+    images: ["assets/products/IMG_3978.JPG"]
+  },
+  {
+    id: "BallCharmRing",
+    name: "Ball Charm Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Slim band with a cluster of four polished dangling balls.",
+    images: ["assets/products/IMG_3979.JPG"]
+  },
     {
     id: "ring1",
     name: "Onyx Ring",
