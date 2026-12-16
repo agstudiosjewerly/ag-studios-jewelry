@@ -31,11 +31,11 @@ const products = [
   },
   {
     id: "HeartLocket",
-    name: "Vintage Heart Locket",
+    name: "Vintage Heart Locket - SOLD",
     category: "Pendants",
     price: "Price on request",
     material: "Sterling silver",
-    status: "Available",
+    status: "Sold",
     condition: "Vintage condition; please see photographs.",
     description: "Vintage Heart Locket",
     images: ["assets/products/HeartLocket.JPG"]
