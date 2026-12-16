@@ -52,6 +52,226 @@ const products = [
     description: "Add a short description of this piece, its details and character.",
     images: ["assets/products/Earrings1.JPG"]
   },
+  {
+    id: "SwirlShellPendant",
+    name: "Swirl Shell Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Marquise-shaped pendant with a cream shell-like inlay and silver swirl details.",
+    images: ["assets/products/IMG_3950.jpg"]
+  },
+  {
+    id: "OvalReddishBrownPendant",
+    name: "Oval Reddish-Brown Stone Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Oval reddish-brown cabochon stone in a rope-textured silver-tone setting.",
+    images: ["assets/products/IMG_3951.jpg"]
+  },
+  {
+    id: "PetiteDarkBrownPendant",
+    name: "Petite Dark Brown Stone Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Small oval dark brown stone with beaded accents at the top.",
+    images: ["assets/products/IMG_3952.jpg"]
+  },
+  {
+    id: "PurpleTeardropPendant",
+    name: "Purple Teardrop Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Faceted purple teardrop stone in a smooth bezel setting.",
+    images: ["assets/products/IMG_3953.jpg"]
+  },
+  {
+    id: "BlueTeardropPendant",
+    name: "Deep Blue Teardrop Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Faceted deep blue teardrop stone in a polished bezel setting.",
+    images: ["assets/products/IMG_3954.jpg"]
+  },
+  {
+    id: "BlackCushionPendant",
+    name: "Black Cushion Stone Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Cushion-shaped black stone framed in a textured silver-tone setting.",
+    images: ["assets/products/IMG_3955.jpg"]
+  },
+  {
+    id: "LargeBlackOvalPendant",
+    name: "Large Black Oval Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Large polished black oval cabochon in a simple bezel setting.",
+    images: ["assets/products/IMG_3956.jpg"]
+  },
+  {
+    id: "LilacRoundPendant",
+    name: "Round Lilac Stone Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Round faceted lilac stone in a simple bezel setting.",
+    images: ["assets/products/IMG_3957.jpg"]
+  },
+  {
+    id: "PetiteDarkOvalPendant",
+    name: "Petite Dark Oval Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Small dark oval cabochon in a textured frame with a ridged bail.",
+    images: ["assets/products/IMG_3958.jpg"]
+  },
+  {
+    id: "PurpleTwoStonePendant",
+    name: "Purple Two-Stone Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Faceted purple oval stone topped with a small heart-shaped accent stone.",
+    images: ["assets/products/IMG_3959.jpg"]
+  },
+  {
+    id: "PalePinkSquarePendant",
+    name: "Pale Pink Square Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Soft pale pink cushion-shaped cabochon in a slim bezel setting.",
+    images: ["assets/products/IMG_3960.jpg"]
+  },
+  {
+    id: "PaleBlueRectanglePendant",
+    name: "Pale Blue Stone Pendant",
+    category: "Pendants",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Petite rectangular pale blue stone with a milky glow.",
+    images: ["assets/products/IMG_3961.jpg"]
+  },
+  {
+    id: "WovenChainBracelet",
+    name: "Woven Chain Bracelet",
+    category: "Bracelets",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Woven herringbone-pattern chain with a detailed bar clasp.",
+    images: ["assets/products/IMG_3962.jpg"]
+  },
+  {
+    id: "MultiRingLinkBracelet",
+    name: "Multi-Ring Link Bracelet",
+    category: "Bracelets",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Wide bracelet made of layered interlocking round links.",
+    images: ["assets/products/IMG_3963.jpg"]
+  },
+  {
+    id: "WideMeshBracelet",
+    name: "Wide Mesh Bracelet",
+    category: "Bracelets",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Wide, flexible-looking mesh design.",
+    images: ["assets/products/IMG_3964.jpg"]
+  },
+  {
+    id: "WaveLinkBracelet",
+    name: "Wave Link Bracelet",
+    category: "Bracelets",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Delicate wavy bar links with small round accents and a lobster clasp.",
+    images: ["assets/products/IMG_3965.jpg"]
+  },
+  {
+    id: "FlatChainBracelet",
+    name: "Flat Chain Bracelet",
+    category: "Bracelets",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Slim flat chain with a spring ring clasp.",
+    images: ["assets/products/IMG_3966.jpg"]
+  },
+  {
+    id: "WavyHoopDropEarrings",
+    name: "Wavy Hoop Drop Earrings",
+    category: "Earrings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Open circle drop earrings with flowing wire details and small bright accents.",
+    images: ["assets/products/IMG_3967.jpg"]
+  },
+  {
+    id: "LongThreaderEarrings",
+    name: "Long Curved Threader Earrings",
+    category: "Earrings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Sleek, elongated curved earrings with a tapered design.",
+    images: ["assets/products/IMG_3968.jpg"]
+  },
+  {
+    id: "RoseRing",
+    name: "Rose Ring",
+    category: "Rings",
+    price: "Price on request",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Ring featuring a sculpted rose with darkened detailing.",
+    images: ["assets/products/IMG_3969.jpg"]
+  },
     {
     id: "ring1",
     name: "Onyx Ring",
@@ -64,4 +284,5 @@ const products = [
     description: "Vintage onyx diamond silver ring",
     images: ["assets/products/Ring1.JPG"]
   }
+  
 ];
