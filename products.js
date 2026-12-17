@@ -363,11 +363,11 @@ const products = [
   },
   {
     id: "SculptedStarRing",
-    name: "Sculpted Star Ring",
+    name: "Sculpted Star Ring - SOLD",
     category: "Rings",
     price: "$40.00",
     material: "Sterling silver",
-    status: "Available",
+    status: "Sold",
     condition: "Vintage condition; please see photographs.",
     description: "Statement ring with a dimensional, pointed star.",
     images: ["assets/products/IMG_3976.JPG"]
