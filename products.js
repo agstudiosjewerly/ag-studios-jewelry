@@ -43,8 +43,8 @@ const products = [
   {
     id: "EngravedOvalEarrings",
     name: "Engraved Oval Earrings",
-    category: "$65.00",
-    price: "Price on request",
+    category: "Earrings",
+    price: "$65.00",
     material: "Sterling silver",
     status: "Available",
     condition: "Vintage condition; please see photographs.",
