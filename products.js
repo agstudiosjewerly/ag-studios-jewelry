@@ -307,17 +307,6 @@ const products = [
     images: ["assets/products/IMG_3968.jpg"]
   },
   {
-    id: "RoseRing",
-    name: "Rose Ring",
-    category: "Rings",
-    price: "$45.00",
-    material: "Sterling silver",
-    status: "Available",
-    condition: "Vintage condition; please see photographs.",
-    description: "Ring featuring a sculpted rose with darkened detailing.",
-    images: ["assets/products/IMG_3969.jpg"]
-  },
-  {
     id: "FivePetalFlowerRing",
     name: "Five-Petal Flower Ring",
     category: "Rings",
@@ -330,11 +319,11 @@ const products = [
   },
   {
     id: "CoilCharmRing",
-    name: "Coil Ring with Bead Charms",
+    name: "Coil Ring with Bead Charms - SOLD",
     category: "Rings",
     price: "$40.00",
     material: "Sterling silver",
-    status: "Available",
+    status: "Sold",
     condition: "Vintage condition; please see photographs.",
     description: "Wide coiled band with small dangling bead charms.",
     images: ["assets/products/IMG_3973.JPG"]
@@ -352,11 +341,11 @@ const products = [
   },
   {
     id: "LayeredCrossoverRing",
-    name: "Layered Crossover Ring",
+    name: "Layered Crossover Ring - SOLD",
     category: "Rings",
     price: "$45.00",
     material: "Sterling silver",
-    status: "Available",
+    status: "Sold",
     condition: "Vintage condition; please see photographs.",
     description: "Domed band of overlapping, crisscrossing strands.",
     images: ["assets/products/IMG_3975.JPG"]
@@ -404,6 +393,17 @@ const products = [
     condition: "Vintage condition; please see photographs.",
     description: "Slim band with a cluster of four polished dangling balls.",
     images: ["assets/products/IMG_3979.JPG"]
+  },
+    {
+    id: "RoseRing",
+    name: "Rose Ring",
+    category: "Rings",
+    price: "$45.00",
+    material: "Sterling silver",
+    status: "Available",
+    condition: "Vintage condition; please see photographs.",
+    description: "Ring featuring a sculpted rose with darkened detailing.",
+    images: ["assets/products/IMG_3969.jpg"]
   },
     {
     id: "ring1",
