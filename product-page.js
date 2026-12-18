@@ -27,7 +27,7 @@ if (!product) {
         <div><dt>Measurements</dt><dd>${product.dimensions}</dd></div>
       </dl>
       <a class="inquiry-button" href="mailto:hello@yourbrand.com?subject=${encodeURIComponent("Inquiry about " + product.name)}">Inquire about this piece ↗</a>
-      <p class="fine-print">Replace the inquiry email in product-page.js with your business email.</p>
+      <p class="fine-print">agstudios.jewelry@gmail.com</p>
     </section>
   `;
 
