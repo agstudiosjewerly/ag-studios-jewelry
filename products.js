@@ -308,11 +308,11 @@ const products = [
   },
   {
     id: "FivePetalFlowerRing",
-    name: "Five-Petal Flower Ring",
+    name: "Five-Petal Flower Ring - SOLD",
     category: "Rings",
     price: "$45.00",
     material: "Sterling silver",
-    status: "Available",
+    status: "Sold",
     condition: "Vintage condition; please see photographs.",
     description: "Ring with a sculpted five-petal flower and darkened detailing.",
     images: ["assets/products/IMG_3972.JPG"]
